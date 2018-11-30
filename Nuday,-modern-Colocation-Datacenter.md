@@ -4,7 +4,7 @@ It has 0-minute infrastructural downtime since operation started. Slab-to-Slab c
 
 The datacenter has customer lounge and workspace, truck level loading dock, side maintenance entry and 2 level of security authentication to enter the datacenter floor. The Amber datacenter is built with Tier 2 specifications.
 
-Nuday is the first [https://nuday.com/managed-colocation/](Colocation in Canada) data center that offers Smart Out Of Band management solution to the clients.
+Nuday is the first [colocation in canada](https://nuday.com/managed-colocation/) data center that offers Smart Out Of Band management solution to the clients.
 
 racks-colocation
 
